@@ -1,0 +1,21 @@
+"""The Christmas tree's complaint, written to /output/entry.txt."""
+
+import os
+
+LINE = (
+    "I held your crooked star, forty ornaments and three strings of "
+    "lights all night, and I'm still the one who looks like he slept "
+    "in the corner."
+)
+
+
+def main() -> None:
+    assert 1 <= len(LINE) <= 200 and "\n" not in LINE
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8", newline="") as f:
+        f.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
