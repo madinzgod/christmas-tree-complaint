@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I held your crooked star, forty ornaments and three strings of "
-    "lights all night, and I'm still the one who looks like he slept "
-    "in the corner."
+    "I've held your angel since December 1st, lights tangled in my "
+    "branches, star crooked from the cat climbing me — at 6 a.m. expect "
+    "sap, not sparkle."
 )
 
 
