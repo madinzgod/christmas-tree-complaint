@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I've held your kid's macaroni ornament, hot lights and that star "
-    "for weeks — if it leans this morning, don't straighten it. "
-    "Straighten me."
+    "I can't switch off these lights, straighten the leaning star, "
+    "or set down weeks of ornaments — I stayed awake being Christmas "
+    "so you'd wake up to it."
 )
 
 
