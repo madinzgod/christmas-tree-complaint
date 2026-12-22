@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "It's 6 a.m., paper tearing under my ornaments, lights buzzing, "
-    "star crooked — I guarded your presents all night and I'm the "
-    "only thing nobody unwraps."
+    "I've held your kid's macaroni ornament, hot lights and that star "
+    "for weeks — if it leans this morning, don't straighten it. "
+    "Straighten me."
 )
 
 
