@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I've held your angel since December 1st, lights tangled in my "
-    "branches, star crooked from the cat climbing me — at 6 a.m. expect "
-    "sap, not sparkle."
+    "You left my water bowl empty, ornaments heavy, lights burning, "
+    "star leaning — so the needles on your rug aren't confetti, "
+    "they're my signature."
 )
 
 
