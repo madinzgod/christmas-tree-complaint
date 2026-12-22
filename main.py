@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "You left my water bowl empty, ornaments heavy, lights burning, "
-    "star leaning — so the needles on your rug aren't confetti, "
-    "they're my signature."
+    "It's 6 a.m., paper tearing under my ornaments, lights buzzing, "
+    "star crooked — I guarded your presents all night and I'm the "
+    "only thing nobody unwraps."
 )
 
 
