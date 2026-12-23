@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "I can't switch off these lights, straighten the leaning star, "
-    "or set down weeks of ornaments — I stayed awake being Christmas "
-    "so you'd wake up to it."
+    "Six a.m., paper everywhere, and I've held forty ornaments, a "
+    "cat-bent star, and lights I can't switch off all night — merry "
+    "Christmas, I'm the furniture."
 )
 
 
